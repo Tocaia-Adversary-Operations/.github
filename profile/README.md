@@ -18,7 +18,7 @@
 <h3 align="center">Someone is already watching your environment. Make sure it's us.</h3>
 <br>
 <p>
-  <b>Tocaia Adversary Operations</b> is an offensive security firm specializing in adversary and corporate counterintelligence operations. We measure how far a real adversary can get inside your environment, how long your defenders take to detect them, and what that gap costs your business.
+  <b>Tocaia Adversary Operations</b> is an offensive security firm specializing in adversary simulation and corporate counterintelligence operations. We measure how far a real adversary can get inside your environment, how long your defenders take to detect them, and what that gap costs your business.
 </p>
 <br>
 <p>
