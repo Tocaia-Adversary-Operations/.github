@@ -84,9 +84,9 @@
 <hr>
 
 <!-- Footer -->
-<br>
 <p align="center">
   <picture>
     <img src="https://github.com/Tocaia-Adversary-Operations/.github/blob/main/tocaia_wordmark_horizontal.svg" alt="Tocaia · Adversary Operations" width="620">
   </picture>
 </p>
+<br>
